@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "donutflop",
+  "version": "${version}",
+  "name": "DonutFlop",
+  "description": "Client-side HUD, camera, performance presets and local practice tools for Minecraft 1.21.11.",
+  "authors": [
+    "NOH123UNTITLED"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.noh123untitled.donutflop.DonutFlopClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
