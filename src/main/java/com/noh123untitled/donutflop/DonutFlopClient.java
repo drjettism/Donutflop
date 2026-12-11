@@ -52,8 +52,8 @@ public final class DonutFlopClient implements ClientModInitializer {
                 cameraSettingsApplied = true;
             }
 
-            if (client.player != null) {
-                client.getEntityRenderDispatcher().setRenderHitboxes(DonutFlopConfig.get().visualHitboxes);
+
+
             }
         });
     }
